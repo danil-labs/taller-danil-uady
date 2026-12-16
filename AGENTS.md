@@ -269,3 +269,5 @@ regenerar la entrega. No edites a mano el archivo generado ni elimines los origi
 Las animaciones se reproducen a 3×; las cuatro simulaciones se activan en su
 diapositiva. El PDF es estático. No afirmes que las simulaciones numéricas del kit
 se ejecutaron sin comprobarlo; la prueba del navegador solo cubre la presentación.
+
+- **Datos de clientes prohibidos:** Nunca uses nombres, dominios, correos, teléfonos ni `org_id` de clientes reales en código, ejemplos, placeholders, tests ni docs. Usa siempre ejemplos neutros y sintéticos y nunca guardes listas de clientes en el repo.
